@@ -1,0 +1,14 @@
+-- database: ./students_db
+
+-- Чтобы выполнить весь файл, нажмите кнопку ▷ в правом верхнем углу окна.
+
+SELECT * FROM students;
+
+
+INSERT INTO students (name,age) 
+VALUES('Maxim', 14);
+
+UPDATE students SET age = 16 WHERE id = 2;
+
+
+DELETE FROM students WHERE id = 1;
